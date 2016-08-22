@@ -1,7 +1,7 @@
 ##Installation
 
 * Navigate to "Webmin - Webmin Configuration - Webmin Modules" in your Webmin control panel
-* Check "From ftp or http URL" radio button and paste this https://github.com/Real-Gecko/filemin/raw/master/distrib/filemin-2.0.0.linux.wbm.gz
+* Check "From ftp or http URL" radio button and paste this https://github.com/Real-Gecko/filemin/raw/master/distrib/filemin-2.0.2.linux.wbm.gz
 * If previous step did not work then download the file manually, navigate to "Webmin - Webmin Configuration - Webmin Modules", check "From uploaded file" radio button and select downloaded file.
 * Click install module
 
